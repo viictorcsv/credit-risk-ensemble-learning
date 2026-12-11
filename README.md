@@ -187,11 +187,6 @@ A **Regressão Logística** isolada reforça uma lição importante em Ciência 
 - **Random Forest (sem ajuste de limiar):** apesar da maior acurácia (76,30%), foi o segundo pior em custo financeiro (985) por aprovar muitos inadimplentes (187 FN).
 - **KNN:** ficou atrás em todas as métricas principais (ROC-AUC de 0,7080 e F1-Macro de 0,6175) e apresentou alta instabilidade entre partições.
 
-### Próximos Passos Recomendados
-- Otimizar o ponto de corte (*threshold*) das probabilidades do **Stacking** diretamente para minimizar o custo 5:1.
-- Substituir o **KNN** no Nível 0 do Stacking por um algoritmo mais competitivo em dados tabulares (como *Gradient Boosting* ou *LightGBM*).
-- Aplicar regularização/poda nas árvores do Bagging e do Random Forest via validação cruzada aninhada para reduzir o sobreajuste.
-
 ---
 
 ## Estrutura do Repositório e Reprodutibilidade
@@ -217,5 +212,3 @@ Para reproduzir todo o experimento e regerar os gráficos e tabelas, basta abrir
 ## Autor
 
 **Pedro Victor Soares da Silva Araújo**  
-Graduando em Ciência da Computação — Instituto Federal do Maranhão (IFMA)  
-Contato: `pedrosoares@acad.ifma.edu.br`
